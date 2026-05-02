@@ -1,0 +1,1 @@
+This project was developed during Smart India Hackathon to address large-scale supply chain inefficiencies using predictive analytics and AI-driven orchestration workflows.
